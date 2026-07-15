@@ -1,0 +1,236 @@
+/* Site-wide responsive enhancements */
+
+html {
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+img,
+video,
+iframe,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Fluid typography helpers */
+.container_header .head1 {
+  font-size: clamp(2rem, 7vw, 4.5rem);
+  line-height: 1.15;
+  margin-top: 0;
+  padding-top: 0.25rem;
+  overflow: visible;
+}
+
+.container_header .head2 {
+  font-size: clamp(0.75rem, 2.5vw, 1rem);
+  line-height: 1.35;
+}
+
+@media (max-width: 991px) {
+  .container_header .navbar-toggler {
+    margin-top: 0;
+    margin-right: 0;
+    margin-left: auto;
+  }
+
+  .container_header .container-fluid {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+/* Footer contact row on very small screens */
+@media (max-width: 600px) {
+  .footer-contact {
+    gap: 1.5rem;
+  }
+}
+
+/* Service detail pages */
+.page-service .hero-text {
+  font-size: clamp(1.75rem, 6vw, 2.75rem);
+  line-height: 1.2;
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: clamp(0.5rem, 3vw, 1rem);
+  padding-right: clamp(0.5rem, 3vw, 1rem);
+}
+
+@media (max-width: 768px) {
+  .hero-image1,
+  .hero-image2,
+  .hero-image3,
+  .hero-image4,
+  .hero-image5,
+  .hero-image6,
+  .hero-image7,
+  .hero-image8 {
+    height: auto;
+    min-height: 12rem;
+    margin-top: 0;
+  }
+
+  .main-par,
+  .main-par-top,
+  .main-par-bottom {
+    margin-left: clamp(1rem, 5vw, 7%);
+    margin-right: clamp(1rem, 5vw, 7%);
+  }
+}
+
+/* Articles */
+.page-articles .articles-heading {
+  font-size: clamp(2rem, 10vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.page-articles .articles-message {
+  font-size: clamp(1.1rem, 4vw, 1.75rem);
+}
+
+.page-articles .articles-container {
+  width: min(100%, 42rem);
+  padding: clamp(1.5rem, 6vw, 3rem) clamp(1rem, 5vw, 2rem);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Shared buttons — touch-friendly */
+.btn,
+.footer-contact-btn,
+.scroll-to-top {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.btn {
+  line-height: 1.2;
+  padding-top: 0.65rem;
+  padding-bottom: 0.65rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Decorative images — reduce layout interference on smaller viewports */
+@media (max-width: 900px) {
+  .lav-bud,
+  .healthy-mind,
+  .minds,
+  .leaf-services,
+  .leaf4-services {
+    float: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 680px) {
+  .leaf-services,
+  .leaf4-services {
+    display: none;
+  }
+}
+
+/* Header — compact mobile/tablet layout */
+@media (max-width: 991px) {
+  .container_header {
+    display: grid;
+    grid-template-columns: minmax(44px, auto) 1fr minmax(44px, auto);
+    grid-template-rows: auto auto auto auto;
+    align-items: center;
+    padding-bottom: 0.35rem;
+    margin-bottom: 0;
+  }
+
+  .container_header > .image {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  /* Decorative logo overlaps title on desktop; remove from mobile flow entirely */
+  .container_header > .logo {
+    display: none !important;
+    width: auto !important;
+    margin: 0 !important;
+  }
+
+  .container_header .head1 {
+    grid-column: 2;
+    grid-row: 2;
+    margin-top: 0.35rem !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-top: 0;
+    text-align: center;
+  }
+
+  .container_header .head2 {
+    grid-column: 2;
+    grid-row: 3;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    margin-top: 0.35rem;
+    text-align: center;
+  }
+
+  .container_header .h-hr {
+    grid-column: 1 / -1;
+    grid-row: 4;
+    width: min(35%, 10rem) !important;
+    margin: 0.5rem auto 0.35rem !important;
+  }
+
+  /* Menu toggle aligned with title block, not the top wave graphic */
+  .container_header .navbar {
+    position: static;
+    grid-column: 3;
+    grid-row: 2 / 4;
+    align-self: center;
+    justify-self: end;
+    width: auto;
+    padding: 0 0.35rem 0 0;
+    margin: 0;
+    z-index: 1040;
+  }
+
+  .container_header .navbar .container-fluid {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 0;
+    padding: 0;
+    width: auto;
+  }
+
+  .container_header .navbar-brand {
+    display: none;
+  }
+
+  .container_header .navbar-toggler {
+    margin: 0 !important;
+    padding: 0.35rem 0.5rem;
+    align-self: center;
+  }
+}
+
+/* Home page (page-kl) — prevent horizontal overflow from swiper / cards */
+.page-kl .kl-services,
+.page-kl .kl-services__wrap,
+.page-kl .kl-contact__inner {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.page-kl .kl-services__nav-btn {
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+}

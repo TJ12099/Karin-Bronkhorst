@@ -1,0 +1,20 @@
+:root {
+    --color-purple: #6f3a93;
+    --color-purple-deep: #5c0596;
+    --color-purple-dark: #450271;
+    --color-green: #62BE7D;
+    --color-green-deep: rgb(1, 87, 18);
+    --color-green-nav: rgb(0, 63, 13);
+    --color-mint: #dffffc;
+    --color-white: #ffffff;
+    --color-accent: #B67DF3;
+    --color-shadow: #a995cb;
+
+    --font-display: BetterSaturday, "Brush Script MT", cursive;
+    --font-serif: monterchi, Georgia, serif;
+    --font-sans: raleway, system-ui, sans-serif;
+
+    --radius-pill: 50px;
+    --radius-card: 25px;
+    --radius-hero: 70% 100px;
+}

@@ -1,0 +1,24 @@
+@font-face {
+    font-family: BetterSaturday;
+    src: url("../assets/fonts/better-saturday.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: raleway;
+    src: url("../assets/fonts/raleway.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: monterchi;
+    src: url("../assets/fonts/monterchi-serif-regular.otf") format("opentype"),
+         url("../assets/fonts/monterchi-serif.ttf") format("truetype");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}

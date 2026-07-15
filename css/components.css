@@ -1,0 +1,132 @@
+.author {
+    font-family: var(--font-sans);
+    color: var(--color-white);
+    font-size: 100%;
+    text-align: center;
+}
+
+a.btn {
+    text-decoration: none;
+    color: var(--color-white);
+}
+
+.btn {
+    text-decoration: none;
+    border: none;
+    display: inline-block;
+    background-color: var(--color-purple);
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    cursor: pointer;
+    font-size: 110%;
+    line-height: 45px;
+    border-radius: var(--radius-pill);
+    padding-left: 45px;
+    padding-right: 45px;
+    margin-top: 3%;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn a {
+    text-decoration: none;
+    color: var(--color-white);
+    font-family: var(--font-sans);
+    text-align: center;
+}
+
+.btn:hover,
+.btn:focus-visible {
+    background-color: var(--color-green);
+    box-shadow: 0 0 30px rgba(99, 11, 223, 0.651);
+}
+
+.btn:hover a,
+.btn:focus-visible a {
+    color: var(--color-white);
+}
+
+a.button {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: var(--radius-card);
+    color: var(--color-white);
+    background: var(--color-purple);
+    text-decoration: none;
+    margin-top: 25px;
+    transition: all 0.3s ease;
+    font-family: var(--font-sans);
+}
+
+a.button:hover,
+a.button:focus-visible {
+    color: var(--color-white);
+    background-color: var(--color-green);
+}
+
+.form-status {
+    font-family: var(--font-sans);
+    font-size: 95%;
+    color: var(--color-purple-deep);
+    text-align: center;
+    margin-top: 1rem;
+    line-height: 1.5;
+}
+
+/* Scroll to top (matches services carousel .nav-btn) */
+.scroll-to-top {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    z-index: 1050;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: #B67DF3;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    line-height: 1;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(0.5rem);
+    transition: opacity 0.25s ease, visibility 0.25s ease, transform 0.25s ease,
+        background-color 0.3s ease;
+}
+
+.scroll-to-top i {
+    color: #fff;
+}
+
+.scroll-to-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.scroll-to-top:hover,
+.scroll-to-top:focus-visible {
+    background-color: #62BE7D;
+    color: #fff;
+    outline: none;
+}
+
+.scroll-to-top:hover i,
+.scroll-to-top:focus-visible i {
+    color: #fff;
+}
+
+@media (max-width: 480px) {
+    .scroll-to-top {
+        bottom: 1rem;
+        right: 1rem;
+        width: 50px;
+        height: 50px;
+        font-size: 22px;
+    }
+}
