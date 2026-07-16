@@ -21,27 +21,27 @@ body.page-service {
   }
 
   .hero-image1 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/educational.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/educational.jpg");
   }
 
   .hero-image2 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/EMDR.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/EMDR.jpg");
   }
 
   .hero-image3 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/hypnotherapy.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/hypnotherapy.jpg");
   }
 
   .hero-image4 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/individual.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/individual.jpg");
   }
 
   .hero-image5 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/ketamine.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/ketamine.jpg");
   }
 
   .hero-image6 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/play_therapy.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/play_therapy.jpg");
   }
 
   .hero-image7 {
@@ -49,7 +49,7 @@ body.page-service {
   }
 
   .hero-image8 {
-    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/trauma.png");
+    background-image: linear-gradient(#703b9356, #5e29814c), url("../../assets/images/trauma.jpg");
   }
   
   .hero-text {

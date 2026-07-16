@@ -39,11 +39,11 @@ body.page-service-v2 {
 }
 
 .page-service-v2 .svc-hero--playtherapy {
-    background-image: url("../../assets/images/play_therapy.png");
+    background-image: url("../../assets/images/play_therapy.jpg");
 }
 
 .page-service-v2 .svc-hero--emdr {
-    background-image: url("../../assets/images/EMDR.png");
+    background-image: url("../../assets/images/EMDR.jpg");
 }
 
 .page-service-v2 .svc-hero__overlay {
