@@ -202,11 +202,7 @@ function initScrollToTop() {
     };
 
     button.addEventListener("click", () => {
-        if (window.siteLenis) {
-            window.siteLenis.scrollTo(0, { duration: 2.5 });
-        } else {
-            window.scrollTo({ top: 0, behavior: "smooth" });
-        }
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
     });
 
     window.addEventListener("scroll", toggleVisibility, { passive: true });
