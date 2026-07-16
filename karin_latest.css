@@ -177,9 +177,8 @@ body.page-kl {
 
 /* ── Quote strip ── */
 .page-kl .kl-quote {
-    background-color: #dffffc;
+    background-color: var(--color-mint);
     padding: 2.5rem 0 2rem;
-    margin-top: -1%;
 }
 
 .page-kl .kl-quote__inner {
@@ -189,6 +188,7 @@ body.page-kl {
     padding-left: 10%;
     padding-right: 10%;
     text-align: center;
+    background-color: var(--color-mint);
 }
 
 .page-kl .kl-quote blockquote {
@@ -1747,6 +1747,7 @@ my-header a.dropdown-item.kl-nav-active {
 @media (max-width: 600px) {
     .page-kl .kl-quote {
         padding: clamp(1.75rem, 5vw, 2.5rem) 0 clamp(1.5rem, 4vw, 2rem);
+        background-color: var(--color-mint);
     }
 
     .page-kl .kl-quote blockquote {
