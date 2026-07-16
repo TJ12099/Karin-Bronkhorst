@@ -107,7 +107,7 @@ svg {
 
     .page-kl .kl-footer__contact-col h4,
     .page-kl .kl-footer__contact li,
-    .page-kl .kl-footer__contact a {
+    .page-kl .kl-footer ul.kl-footer__contact a {
         color: #ffffff !important;
     }
 

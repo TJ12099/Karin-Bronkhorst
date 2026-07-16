@@ -76,7 +76,7 @@ my-footer {
     margin-bottom: 0.4rem;
 }
 
-.kl-footer ul a {
+.kl-footer ul:not(.kl-footer__contact) a {
     font-family: var(--font-sans);
     font-size: 88%;
     color: rgb(1, 87, 18);
@@ -84,7 +84,7 @@ my-footer {
     transition: color 0.2s ease, padding-left 0.2s ease;
 }
 
-.kl-footer ul a:hover {
+.kl-footer ul:not(.kl-footer__contact) a:hover {
     color: #6f3a93;
     padding-left: 4px;
 }
@@ -108,15 +108,16 @@ my-footer {
     color: #ffffff;
 }
 
-.kl-footer__contact a {
+.kl-footer ul.kl-footer__contact a {
     color: #ffffff;
     text-decoration: none;
     transition: opacity 0.2s ease;
 }
 
-.kl-footer__contact a:hover {
+.kl-footer ul.kl-footer__contact a:hover {
     opacity: 0.85;
     color: #ffffff;
+    padding-left: 0;
 }
 
 .kl-footer__contact i {
