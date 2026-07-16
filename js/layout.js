@@ -156,12 +156,21 @@ class SiteFooter extends HTMLElement {
                         </ul>
                     </div>
 
-                    <div>
+                    <div class="kl-footer__contact-col">
                         <h4>Contact</h4>
                         <ul class="kl-footer__contact">
-                            <li><i class="fa-solid fa-phone" aria-hidden="true"></i> 071 871 4859 / 011 463 8330</li>
-                            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i> reception@karinbronkhorst.co.za</li>
-                            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> 1 Longford Rd, Bryanston, Sandton</li>
+                            <li>
+                                <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                                <a href="tel:+27718714859">071 871 4859</a> / <a href="tel:+27114638330">011 463 8330</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                                <a href="mailto:reception@karinbronkhorst.co.za">reception@karinbronkhorst.co.za</a>
+                            </li>
+                            <li>
+                                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                                <a href="https://maps.app.goo.gl/jQ387G1XZQRpcdMd8" target="_blank" rel="noopener noreferrer">1 Longford Rd, Bryanston, Sandton</a>
+                            </li>
                         </ul>
                     </div>
                 </div>

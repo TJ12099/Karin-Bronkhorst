@@ -72,10 +72,16 @@ svg {
     .page-kl .kl-about,
     .page-kl .kl-journey,
     .page-kl .kl-client-base,
-    .page-kl .kl-newsletter,
-    .page-kl .kl-footer__main,
+    .page-kl .kl-newsletter {
+        background-color: #6f3a93 !important;
+    }
+
     .page-kl .kl-footer__purple-bar {
         background-color: #6f3a93 !important;
+    }
+
+    .page-kl .kl-footer__main {
+        background-color: #dffffc !important;
     }
 
     .page-kl .kl-services {
@@ -95,10 +101,13 @@ svg {
     .page-kl .kl-client-base__list,
     .page-kl .kl-client-base__list li,
     .page-kl .kl-newsletter__text,
-    .page-kl .kl-footer,
-    .page-kl .kl-footer a,
-    .page-kl .kl-footer p,
-    .page-kl .kl-footer h4 {
+    .page-kl .kl-footer__purple-bar p {
+        color: #ffffff !important;
+    }
+
+    .page-kl .kl-footer__contact-col h4,
+    .page-kl .kl-footer__contact li,
+    .page-kl .kl-footer__contact a {
         color: #ffffff !important;
     }
 

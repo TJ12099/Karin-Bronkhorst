@@ -89,17 +89,38 @@ my-footer {
     padding-left: 4px;
 }
 
+.kl-footer__contact-col {
+    background-color: #6f3a93;
+    padding: 1.25rem 1.5rem;
+    border-radius: 14px;
+}
+
+.kl-footer__contact-col h4 {
+    color: #ffffff;
+}
+
 .kl-footer__contact li {
     display: flex;
     align-items: flex-start;
     gap: 0.5rem;
     font-family: var(--font-sans);
     font-size: 88%;
-    color: rgb(1, 87, 18);
+    color: #ffffff;
+}
+
+.kl-footer__contact a {
+    color: #ffffff;
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.kl-footer__contact a:hover {
+    opacity: 0.85;
+    color: #ffffff;
 }
 
 .kl-footer__contact i {
-    color: #B67DF3;
+    color: #dffffc;
     margin-top: 0.15rem;
 }
 
