@@ -105,10 +105,16 @@ svg {
         color: #ffffff !important;
     }
 
-    .page-kl .kl-footer__contact-col h4,
-    .page-kl .kl-footer__contact li,
-    .page-kl .kl-footer ul.kl-footer__contact a {
-        color: #ffffff !important;
+    .page-kl .kl-footer h4 {
+        color: rgb(0, 112, 22) !important;
+    }
+
+    .page-kl .kl-footer ul a {
+        color: rgb(1, 87, 18) !important;
+    }
+
+    .page-kl .kl-footer__contact i {
+        color: #6f3a93 !important;
     }
 
     .page-kl .kl-heading--purple,
