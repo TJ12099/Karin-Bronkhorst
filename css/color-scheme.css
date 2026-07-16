@@ -1,0 +1,145 @@
+/* Keep the designed lavender/mint palette on live sites and dark-mode devices */
+
+html {
+    color-scheme: light only;
+    background-color: #ffffff;
+}
+
+body {
+    color-scheme: light only;
+}
+
+my-header,
+my-footer,
+main,
+section,
+article,
+header,
+footer,
+nav,
+form {
+    color-scheme: light only;
+}
+
+img,
+picture,
+video,
+svg {
+    opacity: 1;
+}
+
+@media (prefers-color-scheme: dark) {
+    html,
+    body {
+        color-scheme: light only !important;
+        filter: none !important;
+        -webkit-filter: none !important;
+    }
+
+    body.page-kl {
+        background-color: #6f3a93 !important;
+    }
+
+    body.page-service {
+        background-color: #dffffc !important;
+    }
+
+    body.page-service-v2 {
+        background: linear-gradient(to bottom, #ffffff 0%, #dffffc 100%) !important;
+        background-color: #dffffc !important;
+    }
+
+    body.page-articles {
+        background-color: #dffffc !important;
+    }
+
+    .page-kl .kl-hero,
+    .page-kl .kl-quote,
+    .page-kl .kl-quote__inner,
+    .page-kl .kl-about__content-bg,
+    .page-kl .kl-therapy-types,
+    .page-kl .kl-contact {
+        background-color: #dffffc !important;
+    }
+
+    .page-kl .kl-growth-white,
+    .page-kl .kl-who {
+        background: linear-gradient(180deg, #dffffc 0%, #ffffff 100%) !important;
+    }
+
+    .page-kl .kl-hero__panel,
+    .page-kl .kl-growth-purple,
+    .page-kl .kl-about,
+    .page-kl .kl-journey,
+    .page-kl .kl-client-base,
+    .page-kl .kl-newsletter,
+    .page-kl .kl-footer__main,
+    .page-kl .kl-footer__purple-bar {
+        background-color: #6f3a93 !important;
+    }
+
+    .page-kl .kl-services {
+        background-color: #ffffff !important;
+    }
+
+    .page-kl .kl-hero__title,
+    .page-kl .kl-hero__credentials h2,
+    .page-kl .kl-hero__credentials p,
+    .page-kl .kl-hero__text,
+    .page-kl .kl-heading--white,
+    .page-kl .kl-growth-purple__text,
+    .page-kl .kl-journey__lead,
+    .page-kl .kl-journey__step h3,
+    .page-kl .kl-journey__step p,
+    .page-kl .kl-client-base__text,
+    .page-kl .kl-client-base__list,
+    .page-kl .kl-client-base__list li,
+    .page-kl .kl-newsletter__text,
+    .page-kl .kl-footer,
+    .page-kl .kl-footer a,
+    .page-kl .kl-footer p,
+    .page-kl .kl-footer h4 {
+        color: #ffffff !important;
+    }
+
+    .page-kl .kl-heading--purple,
+    .page-kl .kl-quote__author,
+    .page-kl .kl-about__text,
+    .page-kl .kl-services__head .kl-heading,
+    .page-kl .kl-contact-info__card h3,
+    .page-kl .kl-contact-form label {
+        color: #6f3a93 !important;
+    }
+
+    .page-kl .kl-quote blockquote {
+        color: rgb(1, 87, 18) !important;
+    }
+
+    .page-kl .kl-growth-white__text,
+    .page-kl .kl-who__intro,
+    .page-kl .kl-who__list li,
+    .page-kl .kl-about__stat span,
+    .page-kl .kl-contact-info__card p,
+    .page-kl .kl-contact-info__card a {
+        color: #1f1f1f !important;
+    }
+
+    .container_header .head1 {
+        color: #6f3a93 !important;
+    }
+
+    .container_header .head2,
+    .container_header .nav-link,
+    .container_header .dropdown-item {
+        color: rgb(0, 63, 13) !important;
+    }
+
+    img,
+    picture,
+    video,
+    svg {
+        filter: none !important;
+        -webkit-filter: none !important;
+        opacity: 1 !important;
+    }
+}
